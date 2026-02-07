@@ -1,0 +1,150 @@
+
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <a href="/ish/index.html">2 sahifaga o'tish</a>
+    
+</head>
+<body>
+    <style>
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Navigatsiya */
+a {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: #ff6b35;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #ff8c42;
+    transform: scale(1.05);
+}
+
+/* H1 */
+h1 {
+    text-align: center;
+    font-size: 3em;
+    margin: 40px 0 20px;
+    color: #ff6b35;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+h1 b {
+    margin-left: 10px;
+}
+
+/* Rasm */
+#rasm {
+    display: block;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+    transition: 0.4s;
+}
+
+#rasm:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(255, 107, 53, 0.5);
+}
+
+/* H2 */
+h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin: 30px 0 20px;
+    color: #fff;
+}
+
+/* Paragraf */
+p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 1.1em;
+    line-height: 1.8;
+    background: rgba(255, 107, 53, 0.1);
+    padding: 25px;
+    border-left: 5px solid #ff6b35;
+    border-radius: 10px;
+    text-align: justify;
+}
+
+/* Go'zalim uslubi */
+#go {
+    animation: fadeInDown 1s ease-in-out;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobil uchun */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+    
+    h2 {
+        font-size: 1.8em;
+    }
+    
+    p {
+        font-size: 1em;
+        padding: 15px;
+    }
+    
+    a {
+        position: static;
+        display: block;
+        width: 200px;
+        margin: 20px auto;
+        text-align: center;
+    }
+}
+
+    </style>
+
+<!--Bu yerda h1 teglarimiz bor -->
+    <h1 id="go">Go'zalim <b>💋</b></h1>
+    <img id="rasm" src="fon rasm.png" alt="Bu yerda rasm bor">
+    <h2>Malibu 2</h2>
+<!--Bu yerda paragraflar bor -->
+    <p>
+        Chevrolet Malibu 2 (Malibu Turbo) - agressiv dizayn, zamonaviy <br> 
+        svetodiodli optika va yaxshilangan aerodinamika bilan ajralib turadigan <br> 
+        biznes-klass sedanidir. O‘zbekistonda asosan 2.0 litrli turbo dvigatel, <br> 
+        avtomat uzatmalar qutisi (AT6), yuqori xavfsizlik (6 ta xavfsizlik yostiqchasi) <br>
+        va qulay interyer bilan jihozlangan. Model oq, kulrang va qora ranglarda taqdim etiladi.  
+    </p>
+
+</body>
+</html>
